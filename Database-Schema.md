@@ -30,9 +30,12 @@
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
 |`activity_type` |string |not null | 
+|`user_id` |integer  | not null, foreign_key, indexed|
 |`route_id` |integer  |  foreign_key, indexed|  
 |`duration` |integer  |  not null |  
 |`created_at`| datetime | not null| 
 |`updated_at`|datetime| not null | 
+* `user_id` references `users`
+* index on `user_id`
 * `route_id` references `routes`
 * index on `route_id`
