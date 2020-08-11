@@ -19,7 +19,7 @@
 |`id` |integer  |  not null, primary key |  
 |`dropped_pins`  |array   |not null | 
 |`distance`  |integer   |not null | 
-|`author_id` |integer  |  not null, indexed|  
+|`author_id` |integer  | foreign_key, not null, indexed|  
 |`created_at`| datetime | not null| 
 |`updated_at`|datetime| not null | 
 * `author_id` references `users` 
@@ -30,7 +30,7 @@
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
 |`activity_type` |string |not null | 
-|`route_id` |integer  |   indexed|  
+|`route_id` |integer  |  foreign_key, indexed|  
 |`duration` |integer  |  not null |  
 |`created_at`| datetime | not null| 
 |`updated_at`|datetime| not null | 
