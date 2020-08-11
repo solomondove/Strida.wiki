@@ -9,7 +9,7 @@ This app is a clone of Strava, the popular running-fitness, social media platfor
 * Users can't use certain features without logging in 
 
 ## 3. Creating Routes (3 days)
-* User can create a new route 
+* User can create a new route, edit a route, read all routes, delete routes (all four CRUD)
 * User can map a route by dropping pins
 * Will calculate distance
 
