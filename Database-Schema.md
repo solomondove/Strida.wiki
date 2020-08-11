@@ -1,5 +1,5 @@
 # PostGres Database Schema 
-## users
+## Users
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## routes
+## Routes
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
@@ -25,7 +25,7 @@
 * `author_id` references `users` 
 * index on `author_id`
 
-## workouts
+## Workouts
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
