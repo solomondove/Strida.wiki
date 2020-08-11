@@ -9,16 +9,17 @@ This app is a clone of Strava, the popular running-fitness, social media platfor
 * Users can't use certain features without logging in 
 
 ## 3. Creating Routes (3 days)
-* User can create a new route, edit a route, read all routes, delete routes (all four CRUD)
+* User can create a new route (the C of CRUD)
 * User can map a route by dropping pins
-* Will calculate distance
+* Will calculate distance traveled
 
 ## 4. Saving Workouts (2 days)
 * Will save workout to database
 * Will calculate stats based on distance and duration of workout 
 
 ## 5. Workout Feed (2 days)
-* Will display the workouts of followed users 
+* Will display the workouts of user. 
+* Will allow the user to view and edit and delete their own workouts, (the RD of CRUD)
 * Allows user to like and comment on individual workouts 
 
 ## 6. Workout Stats/Totals (2 days)
