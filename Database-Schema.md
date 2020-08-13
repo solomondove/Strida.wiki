@@ -1,5 +1,5 @@
 # PostGres Database Schema 
-## Users
+## `users`
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
@@ -13,26 +13,29 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Routes
+## `routes`
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
 |`dropped_pins`  |array   |not null | 
 |`distance`  |integer   |not null | 
+|`elevation_change`  |integer   |not null | 
 |`author_id` |integer  | foreign_key, not null, indexed|  
 |`created_at`| datetime | not null| 
 |`updated_at`|datetime| not null | 
 * `author_id` references `users` 
 * index on `author_id`
 
-## Workouts
+## `workouts`
 |column name|data type | details | 
 |---|---|---|
 |`id` |integer  |  not null, primary key |  
 |`activity_type` |string |not null | 
 |`user_id` |integer  | not null, foreign_key, indexed|
 |`route_id` |integer  |  foreign_key, indexed|  
-|`duration` |integer  |  not null |  
+|`time_elapsed` |integer  |  not null |  
+|`calories_burned` |integer  |  not null |
+|`average_pace` |integer  |  not null |
 |`created_at`| datetime | not null| 
 |`updated_at`|datetime| not null | 
 * `user_id` references `users`
