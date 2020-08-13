@@ -20,8 +20,18 @@ The following routes will render between `NavBar` and `Footer`
 * `/routes`
     * `RoutesIndex`
         * `RouteIndexItem`
-        * `RouteForm`
+* `/routes/new
+    * `RouteForm`
+* `/routes/:id`
+    * `RouteDetails`
+* `/routes/:id/update`
+    * `RouteFrom`
 * `/workouts`
     * `WorkoutIndex`
         * `WorkoutIndexItem`
-        * `WorkoutForm`
+* `/workouts/new`
+    * `WorkoutForm`
+* `/workouts/:id`
+    * `WorkoutDetails`
+* `/workouts/:id/update`
+    * `/WorkoutForm`
