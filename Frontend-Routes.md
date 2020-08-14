@@ -20,7 +20,7 @@ The following routes will render between `NavBar` and `Footer`
 * `/routes`
     * `RoutesIndex`
         * `RouteIndexItem`
-* `/routes/new
+* `/routes/new`
     * `RouteForm`
 * `/routes/:id`
     * `RouteDetails`
