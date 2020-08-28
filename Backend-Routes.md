@@ -4,7 +4,7 @@
 
 ## API Endpoints 
 ### `users`
-* `GET /api/users` - returns the user information 
+* `GET /api/users/:id` - returns the user information 
 * `POST /api/users` - new user sign up
 ### `routes`
 * `GET /api/users/:id/routes` - returns all route information from by one specific user
