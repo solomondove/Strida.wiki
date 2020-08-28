@@ -12,8 +12,8 @@ The following routes will render between `NavBar` and `Footer`
     * `SessionForm` 
 * `/signup`
     * `SessionForm`
-* `/feed`
-    * `MainFeed`
+* `/dashboard`
+    * `Dashboard`
         * `ProfileItem`
         * `WorkoutFeed`
             * `WorkoutIndexItem`
