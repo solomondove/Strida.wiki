@@ -21,17 +21,39 @@
         routes: {
             1: {
                 id: 1,
-                droppedPins: [[12, 12], [13, 14], [12, 12]],
+                name: "around the block and back again",
                 distance: 12.245,
                 authorId: 1,       
             },
             2: {
                 id: 2,
-                droppedPins: [[42.184, 93.1010], [43.12312, 91.123], [44.123, 89.12], [45.12, 90.121]],
+                name: "a quick jaunt",
                 distance: 11.132,
                 authorId: 2, 
             }
         },
+        waypoints: { 
+            1: {
+                id: 1, 
+                lat: 37.833513, 
+                lng: -122.478091, 
+                routeId: 12, 
+                routeOrder: 1
+            }, 
+            2: {
+                id: 2, 
+                lat: 37.935431, 
+                lng: -122.468341, 
+                routeId: 12, 
+                routeOrder: 2
+            }, 
+            1: {
+                id: 3, 
+                lat: 37.836511, 
+                lng: -122.475321, 
+                routeId: 12, 
+                routeOrder: 3
+            }, 
         workouts: { 
             1: {
                 id: 1, 
